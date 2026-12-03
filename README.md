@@ -134,3 +134,4 @@ created. A backend would make links work anywhere.
 **Roadmap:** backend and database, PDF export, copy-link button, close button in the modal.
 
 ## Author
+Mirelle de Sá Almeida
