@@ -7,15 +7,12 @@
 Pick your services, tune the details and get a transparent, shareable quote.<br>
 No meetings. No back-and-forth. Just the number you need.
 
-![Pré-visualização do projeto](./budget.app/assets/nome-da-imagem.png)
+<p align="center">
+  <a href="https://budget-orpin-kappa.vercel.app/" target="_blank">
+    <img src="./budget-app/src/assets/captura%20-%201.png" alt="Budget App home page on desktop" width="800" />
+  </a>
+</p>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-
-<img src="./src/assets/captura - 1.png" alt="Budget App home page on desktop" width="760">
 
 </div>
 
@@ -34,9 +31,8 @@ an interactive experience:
 ## Screenshots
 
 | Quote | Quote detail |
-|:---:|:---:
-| <img src="./src/assets/captura - 3.png" alt="data quote" width="250"> | <img src="./src/assets/Captura - 4.png" alt="Detailed quote page" width="250"> |
-
+|:---:|:---:|
+| <img src="./budget-app/src/assets/captura%20-%203.png" alt="data quote" width="500" /> | <img src="./budget-app/src/assets/Captura%20-%204.png" alt="Detailed quote page" width="500" /> |
 ## Features
 
 | | |
