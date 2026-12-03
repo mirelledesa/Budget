@@ -7,7 +7,7 @@
 Pick your services, tune the details and get a transparent, shareable quote.<br>
 No meetings. No back-and-forth. Just the number you need.
 
-[![Live demo](https://img.shields.io/badge/Live_demo-open_the_app-5bb68a?style=for-the-badge)](https://http://localhost:5173/)
+[![Local demo](https://img.shields.io/badge/Local_demo-open_the_app-5bb68a?style=for-the-badge)](http://localhost:5173)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
