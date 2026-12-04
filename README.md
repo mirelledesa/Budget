@@ -39,7 +39,7 @@ an interactive experience:
 |---|---|
 | **Live total** <br> Select SEO, Ads and/or Web and watch the price update instantly. | **Web configurator** <br> Choose pages and languages, with an info button that explains the cost. |
 | **Smart form** <br> Name, phone and email with clear, friendly validation messages. | **Itemized quotes** <br> Unique ID, date, cost breakdown and total, all in a single view. |
-| **Searchable history** <br> Find past quotes by name and sort by date, amount or name. | **Unique URL** <br> Open any quote at its own address: `/budget/:id`. |
+| **Searchable history** <br> Find past quotes by name and sort by date, amount or name. |
 
 ## How it works
 
